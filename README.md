@@ -16,13 +16,18 @@ My interests include security monitoring, threat detection, incident response, n
 
 ### CompTIA Security+ (SY0-701)
 
-[![CompTIA Security+ Certified](Security%2B-png.png)](https://www.credly.com/badges/eab7d578-6ff6-4a54-a86f-11528561d230/public_url)
+<a href="https://www.credly.com/badges/eab7d578-6ff6-4a54-a86f-11528561d230">
+  <img src="Security+-png.png" alt="CompTIA Security+ Certified" width="180">
+</a>
+
+
 
 **Issued:** December 17, 2026  
 **Expires:** December 17, 2029  
 **Issuer:** CompTIA
 
-[Verify my CompTIA Security+ certification](YOUR_CREDLY_BADGE_LINK)
+[Verify my CompTIA Security+ certification](https://www.credly.com/badges/eab7d578-6ff6-4a54-a86f-11528561d230)
+
 
 ### Google Cybersecurity Professional Certificate
 
