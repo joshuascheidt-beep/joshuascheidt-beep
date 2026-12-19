@@ -14,10 +14,20 @@ My interests include security monitoring, threat detection, incident response, n
 
 ## Certifications
 
-- 🛡️ **CompTIA Security+ (SY0-701)** — December 2026
-- 🎓 **Google Cybersecurity Professional Certificate**
+### CompTIA Security+ (SY0-701)
 
-[View my verified Security+ badge](https://www.credly.com/badges/eab7d578-6ff6-4a54-a86f-11528561d230/public_url)
+[![CompTIA Security+ Certified](Security%2B-png.png)](https://www.credly.com/badges/eab7d578-6ff6-4a54-a86f-11528561d230/public_url)
+
+**Issued:** December 17, 2026  
+**Expires:** December 17, 2029  
+**Issuer:** CompTIA
+
+[Verify my CompTIA Security+ certification](YOUR_CREDLY_BADGE_LINK)
+
+### Google Cybersecurity Professional Certificate
+
+Completed — Google
+
 
 ## Technical Skills
 
